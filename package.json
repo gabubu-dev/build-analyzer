@@ -1,0 +1,19 @@
+{
+  "name": "build-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze Gabe's project patterns and extract building insights",
+  "main": "index.js",
+  "bin": {
+    "build-analyze": "./cli.js"
+  },
+  "scripts": {
+    "analyze": "node cli.js"
+  },
+  "keywords": ["git", "analytics", "patterns", "developer-insights"],
+  "author": "Gabe",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "simple-git": "^3.22.0"
+  }
+}
